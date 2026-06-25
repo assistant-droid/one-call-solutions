@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="660" viewBox="0 0 900 660">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#efe9dd"/><stop offset="1" stop-color="#e2dac9"/>
+</linearGradient>
+<pattern id="hatch" width="26" height="26" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+<rect width="26" height="26" fill="none"/><line x1="0" y1="0" x2="0" y2="26" stroke="rgba(0,0,0,.05)" stroke-width="1"/>
+</pattern>
+</defs>
+<rect width="900" height="660" fill="url(#g)"/>
+<rect width="900" height="660" fill="url(#hatch)"/>
+<rect x="0" y="0" width="120" height="34" fill="#d92b21"/>
+<text x="14" y="22" font-family="monospace" font-size="13" letter-spacing="2" fill="#fff">GAL</text>
+<text x="450" y="330" font-family="monospace" font-size="46" letter-spacing="4" fill="#3c414c" text-anchor="middle">BATHROOM</text>
+<text x="450" y="358" font-family="monospace" font-size="12" letter-spacing="2" fill="#8a8f9b" text-anchor="middle">YOUR PHOTO HERE — 900×660</text>
+<rect x="10" y="10" width="880" height="640" fill="none" stroke="rgba(0,0,0,.18)" stroke-width="1" stroke-dasharray="6 6"/>
+</svg>
